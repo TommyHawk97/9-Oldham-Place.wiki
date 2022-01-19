@@ -1,5 +1,3 @@
-# Tasks
-
 <table role="table">
   <thead>
     <tr>
