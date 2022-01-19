@@ -1,4 +1,4 @@
-Welcome to the 9-Oldham-Place wiki!
+Welcome to the 9 Oldham Place wiki!
 
 <table role="table">
   <thead>
